@@ -1,0 +1,17 @@
+description,category,priority
+"The main light in room 204 is flickering constantly.",Electrical,Medium
+"Water is leaking from the pipe under the sink in the first floor washroom.",Plumbing,High
+"The wifi is not working on the entire 3rd floor.",IT,Medium
+"A window pane is cracked and needs replacement.",Carpentry,Low
+"The fire alarm is beeping for no reason.",Electrical,High
+"My room door lock is stuck.",Carpentry,Medium
+"The toilet in my room won't flush properly.",Plumbing,Medium
+"There's no power in my socket.",Electrical,High
+"The internet connection is very slow today.",IT,Low
+"A chair in the common room is broken.",Carpentry,Low
+"The AC is not cooling the room.",Electrical,Medium
+"Shower drain is completely clogged.",Plumbing,High
+"The router in the hallway is blinking red.",IT,High
+"My cupboard door hinge is broken.",Carpentry,Low
+"The geyser is not providing hot water.",Plumbing,Medium
+"A tube light has fused in the corridor.",Electrical,Low
